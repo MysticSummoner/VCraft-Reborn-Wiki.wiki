@@ -1,0 +1,1 @@
+VCraft has a few key mechanics to help make the Vore systems function. Those systems are Swallowing, Struggling, Digestion, and Absorption. Click on any of these links to navigate to a specific subpage.
