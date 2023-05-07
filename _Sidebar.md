@@ -6,4 +6,4 @@
 * [Struggling](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Struggling)
 * [Digestion and Stomach](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Digestion-and-Stomach)
 * [Absorption](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Absorption)
-### [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Equipment)
+### [Equipment](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Equipment)
