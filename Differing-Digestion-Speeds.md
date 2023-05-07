@@ -1,4 +1,4 @@
-# Swallow Digestion List
+# Digestion Speeds List
 Some mobs have different speeds at which then they are digested, here is a list of included mobs:
 * Slime and Magma Cube: +200% Digestion Speed
 * Wither: -10% Digestion Speed
