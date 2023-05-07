@@ -1,6 +1,6 @@
 # Survival Items
 * [Acid Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Acid-Ring)
 # Creative Only
-* Creativa
-* Expansion Ring
-* Maxima
+* [Creativa](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Creativa)
+* [Expansion Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Expansion-Ring)
+* [Maxima](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Maxima)
