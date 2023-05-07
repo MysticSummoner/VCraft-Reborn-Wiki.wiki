@@ -8,9 +8,9 @@
 * [Absorption](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Absorption)
 ### Special Entity Cases
 * [Special Item Drops (from burping)](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Special-Item-Drops-(from-Burping))
-* Differing Swallow Speeds
-* Differing Digestion Speeds
-* Differing Absorption Speeds
+* [Differing Swallow Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Swallow-Speeds)
+* [Differing Digestion Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Digestion-Speeds)
+* [Differing Absorption Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Absorption-Speeds)
 ### [Equipment](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Equipment)
 * [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Rings)
 * [Neck Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Neck-Items)
