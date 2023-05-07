@@ -3,4 +3,6 @@
 # No Items
 Some entities will not drop items at all, these mobs are:
 * Slimes and Magma Cubes
-* 
+* Ghasts
+
+# Replaced Items
