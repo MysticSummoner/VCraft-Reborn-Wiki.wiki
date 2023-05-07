@@ -7,7 +7,7 @@
 * [Digestion and Stomach](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Digestion-and-Stomach)
 * [Absorption](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Absorption)
 ### Special Entity Cases
-* Special Item Drops (from burping)
+* [Special Item Drops (from burping)](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Special-Item-Drops-(from-Burping))
 * Differing Swallow Speeds
 * Differing Digestion Speeds
 * Differing Absorption Speeds
