@@ -6,3 +6,4 @@
 * [Struggling](https://github.com/MysticSummoner/VCraft-Wiki/wiki/Struggling)
 * [Digestion and Stomach](https://github.com/MysticSummoner/VCraft-Wiki/wiki/Digestion-and-Stomach)
 * [Absorption](https://github.com/MysticSummoner/VCraft-Wiki/wiki/Absorption)
+# Equipment
