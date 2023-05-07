@@ -1,5 +1,5 @@
 # Survival Items
-Acid Ring
+* Acid Ring
 # Creative Only
 * Creativa
 * Expansion Ring
