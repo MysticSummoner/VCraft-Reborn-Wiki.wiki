@@ -8,6 +8,7 @@ Some entities will not drop items at all, these mobs are:
 # Replaced Items
 Some entities will drop something else instead of bone bits
 * Wither: Nether Star
+* Iron Golem: Iron
 
 # Additional/Modified Items
 Some entities will drop additional bones or give drops alongside bone bits
