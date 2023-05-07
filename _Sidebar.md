@@ -6,6 +6,11 @@
 * [Struggling](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Struggling)
 * [Digestion and Stomach](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Digestion-and-Stomach)
 * [Absorption](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Absorption)
+### Special Entity Cases
+* Special Item Drops (from burping)
+* Differing Swallow Speeds
+* Differing Digestion Speeds
+* Differing Absorption Speeds
 ### [Equipment](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Equipment)
 * [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Rings)
 * [Neck Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Neck-Items)
