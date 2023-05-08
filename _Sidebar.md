@@ -12,6 +12,6 @@
 * [Differing Swallow Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Swallow-Speeds)
 * [Differing Digestion Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Digestion-Speeds)
 * [Differing Absorption Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Absorption-Speeds)
-### [Equipment](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Equipment)
+### Equipment
 * [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Rings)
 * [Neck Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Neck-Items)
