@@ -15,3 +15,4 @@
 ### Equipment
 * [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Rings)
 * [Neck Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Neck-Items)
+### Bug Documentation
