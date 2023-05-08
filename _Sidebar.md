@@ -1,7 +1,7 @@
 # Home
 ### [Homepage](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki)
 # Main Sections
-### [Mechanics](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Mechanics)
+### Mechanics
 * [Swallowing](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Swallowing)
 * [Struggling](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Struggling)
 * [Digestion and Stomach](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Digestion-and-Stomach)
