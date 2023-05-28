@@ -5,3 +5,6 @@
   * Digestion Speed begins decreasing at 25 Overwhelmed and scales linearly up to -40% at 100 Overwhelmed
   * Absorption Speed begins decreasing at 40 Overwhelmed and scales linearly up to -60% at 100 Overwhelmed
 * Overwhelmed gain now increases depending on missing player health, increasing by 3% per missing player health.
+### Prey Escape Chances
+* Prey Escape chance now increases by 1.2% per missing player HP
+* Prey Escape chance gets a 1.3 multiplier for 4.5 seconds after the player sprints and 1.75 seconds after the player jumps.
