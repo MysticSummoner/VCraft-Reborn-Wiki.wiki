@@ -1,6 +1,6 @@
 # 1.1.0
 ### Overwhelmed
-* Now decreases speed of Swallowing, Digesting, and Absorbing depending on how high it is
+* Overwhelmed now decreases speed of Swallowing, Digesting, and Absorbing depending on how high it is
   * Swallowing Speed decreases by 2% per Overwhelmed, up until 50 where swallowing is completely disabled.
   * Digestion Speed begins decreasing at 25 Overwhelmed and scales linearly up to -40% at 100 Overwhelmed
   * Absorption Speed begins decreasing at 40 Overwhelmed and scales linearly up to -60% at 100 Overwhelmed
