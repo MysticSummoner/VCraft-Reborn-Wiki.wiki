@@ -7,4 +7,4 @@
 * Overwhelmed gain now increases depending on missing player health, increasing by 3% per missing player health.
 ### Prey Escape Chances
 * Prey Escape chance now increases by 1.2% per missing player HP
-* Prey Escape chance gets a 1.3 multiplier for 4.5 seconds after the player sprints and 1.75 seconds after the player jumps.
+* Prey Escape chance gets a 1.3x multiplier for 4.5 seconds after the player sprints and 1.75 seconds after the player jumps.
