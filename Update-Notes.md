@@ -9,3 +9,6 @@
 ### Prey Escape Chances
 * Prey Escape chance now increases by 1.2% per missing player HP
 * Prey Escape chance gets a 1.3x multiplier for 4.5 seconds after the player sprints and 1.75 seconds after the player jumps.
+### removeMaxSize Gamerule
+* Replaces Expansion Ring
+* Removed Expansion Ring
