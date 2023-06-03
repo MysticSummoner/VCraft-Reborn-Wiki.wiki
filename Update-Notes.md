@@ -5,6 +5,8 @@
     * Villager Skull
   * Tamed Mobs
     * Tattered Collar
+### Swallowing Speed
+* Swallowing Speed now follows an exponential curve function, meaning you are punished more for not looking as far up but get more rewarded for looking upwards.
 ### Overwhelmed
 * Overwhelmed now decreases speed of Swallowing, Digesting, and Absorbing depending on how high it is
   * Swallowing Speed decreases by 2% per Overwhelmed, up until 50 where swallowing is completely disabled.
