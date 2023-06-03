@@ -12,4 +12,4 @@ There are multiple things that can decide if a target can be eaten. The reasons 
 The current prey with special limitations are: Vex (can fly through things, therefore cannot be eaten), Wither (needs a special charm).
 
 # Swallowing Speed
-You'll swallow faster depending on how far up you're looking. Looking all the way up will let you swallow at your max speed, while looking all the way down will only let you swallow at 20% of your max speed. So to ensure you get meals down as fast as possible, make sure to always look up!
+You'll swallow faster depending on how far up you're looking. Looking all the way up will let you swallow at your max speed, while looking all the way down will only let you swallow at 15% of your max speed, following an exponential curve function. So to ensure you get meals down as fast as possible, make sure to always look up!
