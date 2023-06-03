@@ -22,7 +22,7 @@
 ### removeMaxSize Gamerule
 * Replaces Expansion Ring's function
 ### Expansion Ring
-* Has been removed from the mod
+* Has been removed from the mod due to the removeMaxSize Gamerule replacing it
 ### Stats Display Changes
 * Absorption Now Displays Special Effects of Current Absorption Type
 ### New Curio Items
@@ -33,6 +33,10 @@
 * [Photosynthetic Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Photosynthetic-Ring)
 * [Shadowfall](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Shadowfall)
 * [Paladin's Buckler](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Paladin's-Buckler)
+### Ring Recalculations
+* Due to changes in how rings are applied, rings can no longer be stacked
+### Maxima Ring
+* Due to it no longer being able to stack with itself, its effect has been increased from 1200% -> 2000%
 ### Wiki Changes
 * Added to Special Entity Cases:
   * Special Struggle Effects
