@@ -20,4 +20,4 @@
 * [Belt Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Belt-Items)
 ### Blocks
 * [Necromancing Table](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Necromancing-Table)
-### [Bug Doumentation](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Bug-Documentation)
+### [UPDATE NOTES](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Update-Notes)
