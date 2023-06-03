@@ -2,7 +2,9 @@
 ### Necromancing Table
 * A Special table that allows specific types of mobs to be revived after being digested, the applicable mob types are:
   * Villagers
+    * Villager Skull
   * Tamed Mobs
+    * Tattered Collar
 ### Overwhelmed
 * Overwhelmed now decreases speed of Swallowing, Digesting, and Absorbing depending on how high it is
   * Swallowing Speed decreases by 2% per Overwhelmed, up until 50 where swallowing is completely disabled.
