@@ -22,9 +22,13 @@
 ### Stats Display Changes
 * Absorption Now Displays Special Effects of Current Absorption Type
 ### New Curio Items
-* [Paladin's Buckler](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Paladin's-Buckler)
+* [Choker](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Choker)
+* [Piglin Choker](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Piglin-Choker)
+* [Shulker Choker](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Shulker-Choker)
+* [Ease Pendant](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Ease-Pendant)
 * [Photosynthetic Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Photosynthetic-Ring)
 * [Shadowfall](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Shadowfall)
+* [Paladin's Buckler](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Paladin's-Buckler)
 ### Wiki Changes
 * Added to Special Entity Cases:
   * Special Struggle Effects
