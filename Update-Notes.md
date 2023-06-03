@@ -1,5 +1,6 @@
 # 1.1.0
 ### Necromancing Table
+* [Necromancing Table](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Necromancing-Table)
 * A Special table that allows specific types of mobs to be revived after being digested, the applicable mob types are:
   * Villagers
     * Villager Skull
