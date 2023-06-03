@@ -21,6 +21,8 @@
 * Has been removed from the mod
 ### Stats Display Changes
 * Absorption Now Displays Special Effects of Current Absorption Type
+### New Curio Items
+* [Paladin's Buckler](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Paladin's-Buckler)
 ### Wiki Changes
 * Added to Special Entity Cases:
   * Special Struggle Effects
