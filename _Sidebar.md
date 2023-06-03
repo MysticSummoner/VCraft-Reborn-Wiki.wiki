@@ -9,6 +9,8 @@
 * [Burping up Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Burping-up-Items)
 ### Special Entity Cases
 * [Special Item Drops (from burping)](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Special-Item-Drops-(from-Burping))
+* [Special Struggling Effects](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Special-Struggling-Effects)
+* [Special Absorption Effects](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Special-Absorption-Effects)
 * [Differing Swallow Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Swallow-Speeds)
 * [Differing Digestion Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Digestion-Speeds)
 * [Differing Absorption Speeds](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Differing-Absorption-Speeds)
