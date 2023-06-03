@@ -2,5 +2,9 @@
 * [Acid Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Acid-Ring)
 # Creative Only
 * [Creativa](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Creativa)
-* [Expansion Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Expansion-Ring)
 * [Maxima](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Maxima)
+
+***
+
+# Removed Rings
+* [Expansion Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Expansion-Ring)
