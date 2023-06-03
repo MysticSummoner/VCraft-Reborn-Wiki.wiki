@@ -18,5 +18,5 @@
 * [Rings](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Rings)
 * [Neck Items](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Neck-Items)
 ### Blocks
-* 
+* [Necromancing Table](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Necromancing-Table)
 ### [Bug Doumentation](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Bug-Documentation)
