@@ -19,6 +19,8 @@
 * Replaces Expansion Ring's function
 ### Expansion Ring
 * Has been removed from the mod
+### Stats Display Changes
+* Absorption Now Displays Special Effects of Current Absorption Type
 ### Wiki Changes
 * Added to Special Entity Cases:
   * Special Struggle Effects
