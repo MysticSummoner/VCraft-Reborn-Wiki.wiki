@@ -23,6 +23,8 @@
 * Absorption Now Displays Special Effects of Current Absorption Type
 ### New Curio Items
 * [Paladin's Buckler](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Paladin's-Buckler)
+* [Photosynthetic Ring](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Photosynthetic-Ring)
+* [Shadowfall](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Shadowfall)
 ### Wiki Changes
 * Added to Special Entity Cases:
   * Special Struggle Effects
