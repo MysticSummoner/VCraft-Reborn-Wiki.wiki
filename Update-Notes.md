@@ -12,3 +12,7 @@
 ### removeMaxSize Gamerule
 * Replaces Expansion Ring
 * Removed Expansion Ring
+### Wiki Changes
+* Added to Special Entity Cases:
+  * Special Struggle Effects
+  * Special Absorption Effects
