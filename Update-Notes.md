@@ -6,14 +6,14 @@
 * Wither Skeletons no longer drop bones and bone bits.
 ### New Common Items
 * Unremarkable Ring
- * Used as a basic crafting material for now
+  * Used as a basic crafting material for now
 ### New Rare/Special Digestion Drops
 * Piglin Trinket
-* * 10% Chance from Piglins
+  * 10% Chance from Piglins
 * Necrotic Bone
-* * 7% Chance from Wither Skeletons
+  * 7% Chance from Wither Skeletons
 * Eye of Undying
-* * Guaranteed drop from Evokers
+  * Guaranteed drop from Evokers
 
 # 1.1.0
 ### Necromancing Table
