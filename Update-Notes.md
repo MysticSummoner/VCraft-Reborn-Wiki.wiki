@@ -1,5 +1,5 @@
 # **1.2.0**
-## The Survival Alpha
+## _The Survival Alpha_
 ### Changes
 * Chokers now Snap when prey escapes like they were supposed to
 * Temporarily disabled releasing mobs on death.
@@ -42,7 +42,7 @@ The tiers in parenthesis are what level you have to get the villager to in order
 
 ***
 
-# 1.1.0
+# **1.1.0**
 ### Necromancing Table
 * [Necromancing Table](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Necromancing-Table)
 * A Special table that allows specific types of mobs to be revived after being digested, the applicable mob types are:
