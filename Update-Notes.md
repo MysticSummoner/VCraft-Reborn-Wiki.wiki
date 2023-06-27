@@ -1,3 +1,20 @@
+# 1.2.0
+## The Survival Alpha
+### Changes
+* Chokers now Snap when prey escapes like they were supposed to
+* Temporarily disabled releasing mobs on death.
+* Wither Skeletons no longer drop bones and bone bits.
+### New Common Items
+* Unremarkable Ring
+* * Used as a basic crafting material for now
+### New Rare/Special Digestion Drops
+* Piglin Trinket
+* * 10% Chance from Piglins
+* Necrotic Bone
+* * 7% Chance from Wither Skeletons
+* Eye of Undying
+* * Guaranteed drop from Evokers
+
 # 1.1.0
 ### Necromancing Table
 * [Necromancing Table](https://github.com/MysticSummoner/VCraft-Reborn-Wiki/wiki/Necromancing-Table)
