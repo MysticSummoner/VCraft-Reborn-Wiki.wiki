@@ -14,6 +14,31 @@
   * 7% Chance from Wither Skeletons
 * Eye of Undying
   * Guaranteed drop from Evokers
+### New Crafting Recipes
+I don't have enough time to take screenshots of all of these and upload them to imgur to add here, so all recipes are automatically added to the player's recipe book when they first log in (for those of you that don't use JEI)
+* Choker
+* Piglin Choker
+* Shulker Choker
+* Acid Ring [Common]
+* Acid Ring [Rare]
+* Photosynthetic Ring
+* Wither Pendant
+* Necromancing Table
+* Totem of Undying (Uses Eye of Undying)
+### Obtainable from Villagers:
+The tiers in parenthesis are what level you have to get the villager to in order to have a chance to find the listed trade.
+* Armorer
+  * Paladin's Buckler (Master)
+* Toolsmith
+  * Unremarkable Ring (Novice)
+  * Ease Pendant (Expert)
+* Cleric
+  * Acid Ring [Epic] (Journeyman)
+  * Acid Ring [Legendary] (Master)
+* Wandering Trader
+  * Shadowfall
+
+***
 
 # 1.1.0
 ### Necromancing Table
