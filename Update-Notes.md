@@ -6,7 +6,7 @@
 * Wither Skeletons no longer drop bones and bone bits.
 ### New Common Items
 * Unremarkable Ring
-* * Used as a basic crafting material for now
+ * Used as a basic crafting material for now
 ### New Rare/Special Digestion Drops
 * Piglin Trinket
 * * 10% Chance from Piglins
