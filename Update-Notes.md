@@ -1,4 +1,4 @@
-# 1.2.0
+# **1.2.0**
 ## The Survival Alpha
 ### Changes
 * Chokers now Snap when prey escapes like they were supposed to
