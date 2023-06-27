@@ -37,6 +37,8 @@ The tiers in parenthesis are what level you have to get the villager to in order
   * Acid Ring [Legendary] (Master)
 * Wandering Trader
   * Shadowfall
+### Bugfixes
+* Tattered pet collars weren't saving their associated entity's data like they were supposed to.
 
 ***
 
